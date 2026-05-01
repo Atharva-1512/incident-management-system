@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+ims.db
+
+# Node
+node_modules/
+build/
+.npm/
+
+# IDEs
+.history/
+.vscode/
+.idea/
+.DS_Store
